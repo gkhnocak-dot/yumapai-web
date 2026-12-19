@@ -1,9 +1,9 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var C,D,B={
-agA(d,e){return D.m.dh(A.L9,new B.dHA(d,e))},
+agB(d,e){return D.m.dh(A.L9,new B.dHw(d,e))},
 eh:function eh(d,e){this.a=d
 this.b=e},
-dHA:function dHA(d,e){this.a=d
+dHw:function dHw(d,e){this.a=d
 this.b=e}},A
 C=c[0]
 D=c[2]
@@ -11,11 +11,11 @@ B=a.updateHolder(c[75],B)
 A=c[193]
 B.eh.prototype={}
 var z=a.updateTypes(["a_(eh)"])
-B.dHA.prototype={
+B.dHw.prototype={
 $1(d){return d.b===this.a&&d.a===this.b},
 $S:z+0};(function inheritance(){var y=a.inherit
 y(B.eh,C.ah)
-y(B.dHA,C.dx)})();(function constants(){var y=a.makeConstList
+y(B.dHw,C.dx)})();(function constants(){var y=a.makeConstList
 A.c2b=new B.eh("cafe.coffee_shop","CAFE")
 A.c2j=new B.eh("cafe.tea_house","CAFE")
 A.c1Z=new B.eh("cafe.patisserie","CAFE")
@@ -63,4 +63,4 @@ A.c2G=new B.eh("shopping.street","SHOPPING")
 A.c24=new B.eh("shopping.specialty_food","SHOPPING")
 A.c29=new B.eh("shopping.artisan","SHOPPING")
 A.L9=y([A.c2b,A.c2j,A.c1Z,A.c23,A.c2t,A.c2o,A.c2E,A.c2e,A.c2q,A.c2B,A.c2y,A.c2r,A.c2c,A.c2n,A.c2d,A.c2a,A.c25,A.c2h,A.c2p,A.c2_,A.c2u,A.c22,A.c21,A.c2i,A.c2C,A.c2w,A.c27,A.c2m,A.c2s,A.c2k,A.c2g,A.c2z,A.c28,A.c2x,A.c2A,A.c20,A.c2v,A.c2D,A.c2f,A.c26,A.c2H,A.c2l,A.c2F,A.c2G,A.c24,A.c29],C.aj("T<eh>"))})()};
-(a=>{a["jgrKiShoQuBqXnnEL5zeEN/O1aA="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["3WQKypIxpK6K00bI2zvhFYRlZ6w="]=a.current})($__dart_deferred_initializers__);
