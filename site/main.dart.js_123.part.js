@@ -1,58 +1,70 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
-$__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-Mr(d){return C.epg(d)},
-epg(d){var x=0,w=A.A(y.b),v=1,u=[],t,s,r,q,p,o,n,m,l
-var $async$Mr=A.w(function(e,f){if(e===1){u.push(f)
-x=v}for(;;)switch(x){case 0:n=A.eq(d,0,null)
-v=3
-t=!1
-v=7
-x=10
-return A.u(A.pK(n,B.rJ,null),$async$Mr)
-case 10:t=f
-v=3
-x=9
-break
-case 7:v=6
-m=u.pop()
-if(n.giu()!=="yandexnavi")throw m
-x=9
-break
-case 6:x=3
-break
-case 9:x=!t&&n.giu()==="yandexnavi"?11:12
-break
-case 11:s=D.dWn(d,$.n().i9!=="DRIVE")
-x=s!=null?13:14
-break
-case 13:x=15
-return A.u(A.pK(A.eq(s,0,null),B.rJ,null),$async$Mr)
-case 15:t=f
-case 14:case 12:p=t
-x=!p?16:17
-break
-case 16:x=18
-return A.u(A.pK(n,B.rJ,"_self"),$async$Mr)
-case 18:case 17:v=1
-x=5
-break
-case 3:v=2
-l=u.pop()
-r=A.ax(l)
-p=A.H(n)
-o=A.H(r)
-throw A.Q("Could not launch "+p+": "+o)
-x=5
-break
-case 2:x=1
-break
-case 5:return A.y(null,w)
-case 1:return A.x(u.at(-1),w)}})
-return A.z($async$Mr,w)}},D
-A=c[0]
-B=c[2]
-C=a.updateHolder(c[63],C)
-D=c[67]
+$__dart_deferred_initializers__.current=function(a,b,c,$){var B,C,A={
+dPZ(d){return new A.a5d(d,null)},
+a5d:function a5d(d,e){this.e=d
+this.a=e},
+aMt:function aMt(){var _=this
+_.e=_.d=!1
+_.f=""
+_.c=_.a=_.r=null},
+dbK:function dbK(d){this.a=d},
+dbJ:function dbJ(d){this.a=d},
+dbI:function dbI(d,e,f){this.a=d
+this.b=e
+this.c=f},
+dbH:function dbH(d){this.a=d}},D
+B=c[0]
+C=c[2]
+A=a.updateHolder(c[53],A)
+D=c[83]
+A.a5d.prototype={
+a3(){return new A.aMt()}}
+A.aMt.prototype={
+ac(){this.ah()
+this.r=B.d_(C.qW,new A.dbK(this))},
+n(){var x=this.r
+if(x!=null)x.an(0)
+this.ag()},
+G(d){var x,w,v,u,t,s,r=this,q=B.qt(d,null,y.a)
+q=q==null?null:q.glx()
+x=$.n()
+w=r.a.e
+if(w==null)w=""
+v=w.length===0
+u=v?x.og:w
+t=x.h0
+s=u+"|"+t
+if(r.e&&q===!0&&!r.d&&u.length!==0&&t!==u&&x.kP!=="loading"&&s!==r.f){r.d=!0
+r.f=s
+$.az.ok$.push(new A.dbI(r,v,w))}return C.am}}
 var z=a.updateTypes([])
-var y={b:A.aj("@")}};
-(a=>{a["p52c8BByNW6n49OuLj3XYM5xmKE="]=a.current})($__dart_deferred_initializers__);
+A.dbK.prototype={
+$0(){var x=this.a
+if(x.c!=null)x.l(0,new A.dbJ(x))},
+$S:0}
+A.dbJ.prototype={
+$0(){return this.a.e=!0},
+$S:0}
+A.dbI.prototype={
+$1(d){return this.aIU(d)},
+aIU(d){var x=0,w=B.A(y.f),v,u=this,t,s
+var $async$$1=B.w(function(e,f){if(e===1)return B.x(f,w)
+for(;;)switch(x){case 0:s=u.a
+if(s.c==null){x=1
+break}t=u.b?"today":"detail"
+x=3
+return B.u(B.f7(t,u.c,"","",""),$async$$1)
+case 3:if(s.c!=null)s.l(0,new A.dbH(s))
+case 1:return B.y(v,w)}})
+return B.z($async$$1,w)},
+$S:18}
+A.dbH.prototype={
+$0(){return this.a.d=!1},
+$S:0};(function inheritance(){var x=a.inherit,w=a.inheritMany
+x(A.a5d,B.aa)
+x(A.aMt,B.ag)
+w(B.dC,[A.dbK,A.dbJ,A.dbH])
+x(A.dbI,B.dn)})()
+B.dD(b.typeUniverse,JSON.parse('{"a5d":{"aa":[],"K":[]},"aMt":{"ag":["a5d"]}}'))
+var y={a:B.aj("ah?"),f:B.aj("~")};(function constants(){D.ro=new B.ar(57686,"MaterialIcons",null,!1)})()};
+(a=>{a["woH/CoAxbegZK5vS/hjTiDLrXJA="]=a.current})($__dart_deferred_initializers__);
