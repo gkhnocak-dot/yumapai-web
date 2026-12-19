@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-e5N(d,e){var x,w,v,u="lat_from",t=A.ox(d)
+e6k(d,e){var x,w,v,u="lat_from",t=A.oy(d)
 if(t==null||t.giF()!=="yandexnavi")return null
 x=t.ghY().h(0,"lat_to")
 w=t.ghY().h(0,"lon_to")
@@ -13,4 +13,4 @@ B=c[2]
 C=a.updateHolder(c[69],C)
 var z=a.updateTypes([])
 var y={d:A.aj("T<I>")}};
-(a=>{a["QmTtN1vERglb0UoCk/tgLTkUJ1Y="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["MC45kQ3utHNO9Ed3b3iIDkJowcI="]=a.current})($__dart_deferred_initializers__);

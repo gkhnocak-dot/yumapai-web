@@ -1,6 +1,6 @@
 ((a,b)=>{a[b]=a[b]||{}})(self,"$__dart_deferred_initializers__")
 $__dart_deferred_initializers__.current=function(a,b,c,$){var A,B,C={
-e5H(d,e,f){var x,w,v,u=null,t="yu_undo_5d39"
+e6e(d,e,f){var x,w,v,u=null,t="yu_undo_5d39"
 if(d==null)return
 x=e.a
 switch(x){case"completed":w=A.M("yu_route_completed_6f2c",u)
@@ -9,12 +9,12 @@ case"cancelled":w=A.M("yu_route_cancelled_7bc7",u)
 break
 default:w=A.M("yu_previous_route_closed_679b",u)
 break}v=x==="replaced"
-if(v&&e.gaBC())w=w+" \xb7 "+A.M(t,u)
-v=v&&e.gaBC()&&f!=null?new A.y1(A.M(t,u),f,u):u
-A.yx(d,w,v,new A.Q("yuTripNotice_"+x,y.a),B.c4,!1)}}
+if(v&&e.gaBF())w=w+" \xb7 "+A.M(t,u)
+v=v&&e.gaBF()&&f!=null?new A.y2(A.M(t,u),f,u):u
+A.yy(d,w,v,new A.Q("yuTripNotice_"+x,y.a),B.c4,!1)}}
 A=c[0]
 B=c[2]
 C=a.updateHolder(c[54],C)
 var z=a.updateTypes([])
 var y={a:A.aj("Q<I>")}};
-(a=>{a["09netQj8kVWPDfHDMNoZTClxLvg="]=a.current})($__dart_deferred_initializers__);
+(a=>{a["kSS1J8ek6XZwvUZhj24gwkkVNU8="]=a.current})($__dart_deferred_initializers__);
