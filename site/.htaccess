@@ -23,13 +23,15 @@ RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
 RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
 RewriteRule (^|/)\.(?!well-known) - [F,L]
-# Önceden sıkıştırılmış motor (.wasm) ve simge fontu: tarayıcı kabul ediyorsa .br/.gz eşi sunulur (LiteSpeed bunları kendisi sıkıştırmıyor)
-RewriteCond %{HTTP:Accept-Encoding} br
+# Önceden sıkıştırılmış motor, ana uygulama ve yazı tipleri. Eş dosya yoksa özgün dosya sunulur.
+RewriteCond %{HTTP:Accept-Encoding} "(^|,)\s*br\s*(?:(?:,|$)|;\s*q=(?:1(?:\.0{1,3})?|0?\.\d{0,2}[1-9]\d{0,2})\s*(?:,|$))" [NC]
+RewriteCond %{REQUEST_FILENAME} -f
 RewriteCond %{REQUEST_FILENAME}.br -f
-RewriteRule ^(.+\.(?:wasm|otf))$ $1.br [L,E=no-gzip:1]
-RewriteCond %{HTTP:Accept-Encoding} gzip
+RewriteRule ^(.+\.(?:wasm|otf|ttf)|(?:yu-release/[^/]+/)?main\.dart\.js)$ $1.br [L,E=no-gzip:1]
+RewriteCond %{HTTP:Accept-Encoding} "(^|,)\s*gzip\s*(?:(?:,|$)|;\s*q=(?:1(?:\.0{1,3})?|0?\.\d{0,2}[1-9]\d{0,2})\s*(?:,|$))" [NC]
+RewriteCond %{REQUEST_FILENAME} -f
 RewriteCond %{REQUEST_FILENAME}.gz -f
-RewriteRule ^(.+\.(?:wasm|otf))$ $1.gz [L,E=no-gzip:1]
+RewriteRule ^(.+\.(?:wasm|otf|ttf)|(?:yu-release/[^/]+/)?main\.dart\.js)$ $1.gz [L,E=no-gzip:1]
 RewriteRule ^index\.html$ - [L]
 # Sürümlü paket ve uygulama dosyaları: eksikse sayfaya düşmez, 404 döner (yarım yüklemede tarayıcı HTML'i JS diye kalıcı saklamasın)
 RewriteCond %{REQUEST_FILENAME} !-f
@@ -77,24 +79,56 @@ Header set Cache-Control "public, max-age=86400"
 <IfModule mod_mime.c>
 RemoveType .br .gz
 </IfModule>
+# Sıkıştırılmamış yanıt da kodlamaya göre önbelleklensin.
+<FilesMatch "(?:^main\.dart\.js|\.(?:wasm|otf|ttf))$">
+Header merge Vary Accept-Encoding
+</FilesMatch>
 <FilesMatch "\.wasm\.br$">
 ForceType application/wasm
 Header set Content-Encoding br
-Header append Vary Accept-Encoding
+Header merge Vary Accept-Encoding
 </FilesMatch>
 <FilesMatch "\.wasm\.gz$">
 ForceType application/wasm
 Header set Content-Encoding gzip
-Header append Vary Accept-Encoding
+Header merge Vary Accept-Encoding
 </FilesMatch>
 <FilesMatch "\.otf\.br$">
 ForceType font/otf
 Header set Content-Encoding br
-Header append Vary Accept-Encoding
+Header merge Vary Accept-Encoding
 </FilesMatch>
 <FilesMatch "\.otf\.gz$">
 ForceType font/otf
 Header set Content-Encoding gzip
-Header append Vary Accept-Encoding
+Header merge Vary Accept-Encoding
+</FilesMatch>
+<FilesMatch "main\.dart\.js\.br$">
+ForceType text/javascript
+SetEnv no-gzip 1
+SetEnv no-brotli 1
+Header set Content-Encoding br
+Header merge Vary Accept-Encoding
+</FilesMatch>
+<FilesMatch "main\.dart\.js\.gz$">
+ForceType text/javascript
+SetEnv no-gzip 1
+SetEnv no-brotli 1
+Header set Content-Encoding gzip
+Header merge Vary Accept-Encoding
+</FilesMatch>
+<FilesMatch "\.ttf\.br$">
+ForceType font/ttf
+SetEnv no-gzip 1
+SetEnv no-brotli 1
+Header set Content-Encoding br
+Header merge Vary Accept-Encoding
+</FilesMatch>
+<FilesMatch "\.ttf\.gz$">
+ForceType font/ttf
+SetEnv no-gzip 1
+SetEnv no-brotli 1
+Header set Content-Encoding gzip
+Header merge Vary Accept-Encoding
 </FilesMatch>
 # END YuMapAI
